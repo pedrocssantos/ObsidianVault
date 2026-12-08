@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e789dcfdee7bf7fb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Servidor/Graphify/Mapa-Geral-Servidor-Conversas/next_2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "next_2"
-            }
-          },
-          {
             "id": "3376f11cc18dcd73",
             "type": "leaf",
             "state": {
@@ -35,8 +21,7 @@
               "title": "CLAUDE"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
