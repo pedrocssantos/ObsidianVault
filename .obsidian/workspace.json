@@ -11,14 +11,10 @@
             "id": "3376f11cc18dcd73",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/maximoaldana96/Documentos/GitHub/patrimonio/CLAUDE.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "CLAUDE"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
             }
           }
         ]
@@ -198,6 +194,7 @@
   },
   "active": "3376f11cc18dcd73",
   "lastOpenFiles": [
+    "file:/home/maximoaldana96/Documentos/GitHub/patrimonio/CLAUDE.md",
     "Servidor/08 - Sistemas da Empresa/Sistema de Chamados.md",
     "file:/home/maximoaldana96/Projetos/CanalPOV/episodios/apagao_ep02_roteiro.md",
     "file:/home/maximoaldana96/Projetos/CanalPOV/produto/skill/sem-saida-pov/README.md",
@@ -223,7 +220,6 @@
     "Servidor/Graphify/Sistema de Contratos/verifyRecaptcha()_1.md",
     "Servidor/Graphify/Sistema de Contratos/verifyAndConsumeToken()_2.md",
     "Servidor/Graphify/Sistema de Contratos/verifyAndConsumeToken()_1.md",
-    "Servidor/Graphify/Sistema de Contratos/usuariospage.tsx_2.md",
     "Servidor/graphify-out/cache/last_query_stamp",
     "Servidor/Graphify/Landing Page Grupo 440/graph.html",
     "Servidor/Graphify/Landing Page Grupo 440/graph.canvas",
